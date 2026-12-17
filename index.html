@@ -164,6 +164,31 @@ charset="UTF-8" />
   p { margin: 0 0 12px; }
   p:last-child { margin-bottom: 0; }
 
+  /* Research highlight */
+  .research-highlight {
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin-bottom: 32px;
+  }
+  .research-highlight .highlight-label {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .research-highlight h2 {
+    border: 0;
+    padding: 0;
+    margin: 0 0 6px;
+    font-size: 22px;
+    line-height: 1.35;
+  }
+  .research-highlight p { font-size: 14.5px; }
+
   /* Bio */
   .bio p { font-size: 16px; }
   .bio blockquote {
@@ -268,8 +293,8 @@ charset="UTF-8" />
   .pub-venue { font-size: 13.5px; color: var(--muted); font-style: italic; }
   .pub-status {
     display: inline-block;
-    background: #fff5e6;
-    color: #b56300;
+    background: #e8f5e9;
+    color: #256029;
     padding: 1px 8px;
     border-radius: 3px;
     font-size: 12px;
@@ -484,29 +509,32 @@ charset="UTF-8" />
   </div>
 </header>
 
+<aside class="research-highlight" aria-labelledby="research-highlight-title">
+  <p class="highlight-label">New · Publication news</p>
+  <h2 id="research-highlight-title"><a href="#publications">UniCaMo accepted at ICLR 2027</a></h2>
+  <p>I am a <b>co-first author</b> (equal contribution) of <i>UniCaMo: Unified Camera and Motion Control for Video Diffusion Models</i>.</p>
+</aside>
+
 <section class="bio">
   <blockquote>
     "Connecting the dots<span style="color:#e53935;">.</span><span style="color:#43a047;">.</span><span style="color:#1e88e5;">.</span>"
     <span class="attr">— Steve Jobs</span>
   </blockquote>
   <p>
-    I'm an <b>ML systems engineer</b> focusing on <b>Qualcomm NPUs</b> at
-    <a href="https://www.qualcomm.com/research/artificial-intelligence" target="_blank" rel="noopener">Qualcomm AI Research</a>.
+    I'm an <b>ML systems engineer</b> at
+    <a href="https://www.qualcomm.com/research/artificial-intelligence" target="_blank" rel="noopener">Qualcomm AI Research</a>,
+    where I previously worked as an <b>AI Research Resident</b> on the
+    <b>Robotics and World Model</b> team.
   </p>
   <p>
-    My interest sits at the boundary between <b>model design</b> and <b>ML
-    systems</b> — understanding AI end-to-end, from the learning dynamics of
-    generative models down to the GPU kernels that run them. I am passionate
-    about <b>efficient ML</b>, <b>parallel and distributed computing</b>, and
-    <b>ML systems</b>.
+    My interests bridge <b>model design</b> and <b>ML systems</b>, from generative
+    models to GPU kernels. I want to co-design models and their execution for
+    <b>efficient training and inference</b> across <b>GPUs and NPUs</b>, spanning
+    on-device AI and distributed computing.
   </p>
   <p>
-    I am especially interested in how model architecture, numerical precision,
-    memory movement, and hardware shape the performance of training and
-    inference. I want to profile real workloads, understand their bottlenecks,
-    and co-design models with their execution across <b>GPUs and NPUs</b> —
-    making efficient use of compute, memory, and communication as systems scale
-    from on-device inference to distributed training.
+    My dream is to build <b>intelligent robot assistants</b> that help us in
+    everyday life and become our friends.
   </p>
   <p style="font-size:14.5px; color:var(--muted);">
     <b style="color:var(--fg);">My favourite courses:</b>
@@ -516,8 +544,8 @@ charset="UTF-8" />
     <a href="https://www.youtube.com/@GPUMODE" target="_blank" rel="noopener">GPU-MODE</a>.
   </p>
   <p class="goal">
-    I am applying to PhD programs — I would be grateful for the chance to pursue
-    this direction.
+    I’m seeking PhD opportunities at the intersection of AI and systems.<br>
+    <em>Give me a place to stand, and I’ll move the world.</em>
   </p>
   <div class="interests">
     <span class="tag">Generative models</span>
@@ -558,14 +586,14 @@ charset="UTF-8" />
   <h2>Publications</h2>
 
   <div class="pub">
-    <div class="pub-thumb">3D-Grounded<br>Noise for Video</div>
+    <div class="pub-thumb">UniCaMo<br>Video Control</div>
     <div class="pub-body">
-      <div class="pub-title">Track the Noise, Move the World: 3D-Grounded Motion-Consistent Noise for Controllable Video Generation</div>
+      <div class="pub-title">UniCaMo: Unified Camera and Motion Control for Video Diffusion Models</div>
       <div class="pub-authors">
         Long Vu*, <b>Tan Ngo</b>*, Animesh Karnewar, Amir Habibian, Binh-Son Hua, Hung H. Bui, Minh Hoai, Phong Ha Nguyen
       </div>
       <div class="pub-venue">
-        ICLR 2027 <span class="pub-status">In Submission</span><br>
+        ICLR 2027 <span class="pub-status">Accepted</span><br>
         *Equal contribution
       </div>
       <div class="pub-links">
